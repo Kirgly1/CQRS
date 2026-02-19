@@ -1,0 +1,14 @@
+/home/kirgly/RiderProjects/CQRS/CQRS/bin/Debug/net10.0/CQRS
+/home/kirgly/RiderProjects/CQRS/CQRS/bin/Debug/net10.0/CQRS.deps.json
+/home/kirgly/RiderProjects/CQRS/CQRS/bin/Debug/net10.0/CQRS.runtimeconfig.json
+/home/kirgly/RiderProjects/CQRS/CQRS/bin/Debug/net10.0/CQRS.dll
+/home/kirgly/RiderProjects/CQRS/CQRS/bin/Debug/net10.0/CQRS.pdb
+/home/kirgly/RiderProjects/CQRS/CQRS/obj/Debug/net10.0/CQRS.GeneratedMSBuildEditorConfig.editorconfig
+/home/kirgly/RiderProjects/CQRS/CQRS/obj/Debug/net10.0/CQRS.AssemblyInfoInputs.cache
+/home/kirgly/RiderProjects/CQRS/CQRS/obj/Debug/net10.0/CQRS.AssemblyInfo.cs
+/home/kirgly/RiderProjects/CQRS/CQRS/obj/Debug/net10.0/CQRS.csproj.CoreCompileInputs.cache
+/home/kirgly/RiderProjects/CQRS/CQRS/obj/Debug/net10.0/CQRS.dll
+/home/kirgly/RiderProjects/CQRS/CQRS/obj/Debug/net10.0/refint/CQRS.dll
+/home/kirgly/RiderProjects/CQRS/CQRS/obj/Debug/net10.0/CQRS.pdb
+/home/kirgly/RiderProjects/CQRS/CQRS/obj/Debug/net10.0/CQRS.genruntimeconfig.cache
+/home/kirgly/RiderProjects/CQRS/CQRS/obj/Debug/net10.0/ref/CQRS.dll
